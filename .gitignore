@@ -1,0 +1,19 @@
+# Рабочие данные Docker
+fs/volumes/
+
+# Логи и локальная база Airflow
+logs/
+airflow.db
+
+# Кэш Python
+__pycache__/
+*.pyc
+.venv/
+
+# Файлы редакторов и macOS
+.idea/
+.vscode/
+.DS_Store/kafka/fs/volumes/
+/clickhouse/fs/volumes/
+/kafka/fs/volumes/
+.DS_Store
