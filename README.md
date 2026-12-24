@@ -2,7 +2,7 @@
 
 Стенд для загрузки, обработки и анализа данных о качестве воздуха с использованием Apache Kafka, Apache Airflow и ClickHouse.
 
-👉🏻 Подробное описание проекта
+👉🏻 [Подробное описание проекта](https://github.com/Kotop3ska/air-quality-data-pipeline/blob/main/DESCRIPTION.md)
 
 ## Запуск стенда
 ### 1. Скачайте zip-архив и распакуйте его в корневую папку виртуальной машины
