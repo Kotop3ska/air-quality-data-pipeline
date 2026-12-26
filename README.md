@@ -65,7 +65,7 @@ docker exec kafka-kraft-single \
 ### 6. Настройка Airflow
 
 Перейдите по адресу:
-http://192.168.56.3:8080
+http://<ВАШ_IP>:8080
 
 *login: airflow*
 
