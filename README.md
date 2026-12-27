@@ -5,8 +5,11 @@
 👉🏻 [Подробное описание проекта](https://github.com/Kotop3ska/air-quality-data-pipeline/blob/main/DESCRIPTION.md)
 
 ## Запуск стенда
-### 1. Скачайте zip-архив и распакуйте его в корневую папку виртуальной машины
-👉🏻 https://github.com/Kotop3ska/air-quality-data-pipeline/releases/tag/1.0.0
+### 1. Клонируйте репозиторий или скачайте zip-архив вручную
+
+```bash
+git clone https://github.com/Kotop3ska/air-quality-data-pipeline.git
+```
 
 ### 2. Настройка окружения
 
