@@ -48,8 +48,8 @@ with DAG(
         task_id="trigger_incremental_etl_dag",
         trigger_dag_id="air_quality_incremental_etl_dag",
         wait_for_completion=False,
-        poke_interval=10,
-        deferrable=True,
+        # poke_interval=10,
+        # deferrable=True,
     )
 
     wait_for_kafka_stream >> consume_microbatch >> trigger_etl_dag
