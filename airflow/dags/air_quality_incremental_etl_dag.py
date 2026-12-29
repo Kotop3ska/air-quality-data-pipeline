@@ -219,7 +219,7 @@ with DAG(
                     value,
                     is_interpolated,
                     _message_timestamp,
-                    raw_record_inserted_at,
+                    '{param2}' AS raw_record_inserted_at,
                     _topic,
                     _partition,
                     _offset,
